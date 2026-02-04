@@ -1,0 +1,282 @@
+/* Estilo base para el body */
+body {
+    font-family: "Arial", sans-serif;
+    margin: 0;
+    background-color: #fff0f7;
+    padding-bottom: 40px;
+    min-height: 100vh;  /* Asegura que el cuerpo ocupe al menos toda la altura de la ventana */
+    display: flex;
+    flex-direction: column;
+}
+
+/* Contenedor principal (permite que el pie se quede al fondo) */
+main {
+    flex-grow: 1;  /* Esto asegura que el contenido ocupe el espacio disponible */
+}
+
+/* Header */
+.encabezado {
+    text-align: center;
+    padding: 20px 10px;
+    background-color: #ffcbf2;
+    border-bottom: 1px solid #f0d7d7;
+}
+
+.encabezado h1 {
+    margin: 0;
+    font-size: 2 rem;
+    color: #1a2a5e;
+}
+
+.subtitulo {
+    color: #555;
+    font-size: 1 rem;
+}
+
+#navbar a {
+    color: #252b8e;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 20px;
+    display: inline-block;
+}
+
+/* Sección del Perfil */
+.perfil-container {
+    background-color: white;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(178, 9, 9, 0.15);
+    margin-top: 20px;
+    margin-bottom: 40px;
+    width: 80%;  /* Hace que el perfil ocupe un 80% del ancho disponible */
+    max-width: 1200px;  /* Limita el ancho máximo */
+    margin-left: auto;
+    margin-right: auto;  /* Centra el perfil horizontalmente */
+}
+
+.perfil-info {
+    display: flex;
+    gap: 30px;  /* Espacio entre la foto y el texto */
+    max-width: 100%;  /* Hace que el texto ocupe el espacio restante */
+}
+
+#foto-perfil {
+    width: 200px;   /* Ajustamos el tamaño de la imagen de perfil */
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0px 4px 10px rgba(178, 9, 9, 0.15);
+}
+
+.perfil-texto {
+    max-width: 600px;  /* Aumentamos el espacio para el texto */
+    font-size: 1 rem;
+    line-height: 1.8;
+}
+
+.lista-datos {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.lista-datos li {
+    margin-bottom: 10px;
+    font-size: 1rem;  /* Ajustamos el tamaño del texto de los datos */
+}
+
+#perfil a {
+    color: #a02f8b;
+    text-decoration: none;
+    font-weight: bold;
+}
+/* Título de la sección de proyectos (Ahora usando h1) */
+h1 {
+    text-align: center;  /* Centra el texto */
+    font-size: 2rem;  /* Tamaño de la fuente */
+    margin-bottom: 40px;  /* Espacio debajo del título */
+    color: #a02f8b;  /* Color del texto */
+}
+
+/* Galería de Proyectos */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: center;
+    padding: 40px 0;
+    text-align: center;
+}
+
+/* Cards de proyectos */
+.card {
+    width: 300px;
+    background-color: #f0d9ff;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    text-align: center;
+    margin: 30px;
+
+}
+
+.card-img {
+    width: 220px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 10px auto;
+    display: block;
+}
+
+.card-title {
+    margin-bottom: 10px;
+    color: #5b1e84;
+    font-size: 1 rem;
+}
+/* Título de la sección de contacto */
+h2 {
+    text-align: center;  /* Centra el texto */
+    font-size: 2rem;  /* Tamaño de la fuente */
+    margin-bottom: 40px;  /* Espacio debajo del título */
+    color: #a02f8b;  /* Color del texto */
+}
+
+/* Contenedor del formulario de contacto */
+form {
+    display: flex;
+    flex-direction: column;  /* Las secciones estarán en una columna */
+    gap: 20px;  /* Espacio entre los campos del formulario */
+    max-width: 600px;  /* Ajustamos el ancho máximo */
+    margin: 0 auto;  /* Centra el formulario en la página */
+    padding: 80px;
+    background-color: white;
+    border-radius: 50px;
+    box-shadow: 1 5px 11px rgba(0, 0, 0, 0.1);
+    margin-bottom: 40px;
+}
+
+/* Estilo para las etiquetas */
+form label {
+    font-size: 1rem;
+    color: #5b1e84;
+}
+
+/* Estilo para los campos de entrada */
+form input, form textarea {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font-size: 1rem;
+    width: 100%;  /* Hace que los campos ocupen todo el ancho disponible */
+}
+
+/* Estilo para el botón de envío */
+form button {
+    background-color: #e594da;
+    color: white;
+    padding: 20px 10px;
+    border: none;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+form button:hover {
+    background-color: #dfa6c9;
+}
+}
+
+/* Pie de página */
+footer p {
+    margin: 0; /* Elimina márgenes extra */
+    font-size: 1rem; /* Tamaño de fuente */
+}
+
+/* Footer - Pie de página */
+footer {
+    color: rgb(145, 6, 80);  /* Texto blanco */
+    text-align: center; /* Centra el texto */
+    padding: 10 px; /* Espaciado alrededor del texto */
+    position: relative; /* Asegura que se mantenga en su lugar */
+    width: 100%;  /* Asegura que el pie de página ocupe todo el ancho */
+    bottom: 0; /* Asegura que el pie de página esté en la parte inferior */
+}
+
+/* Pie de página */
+footer p {
+    margin: 0; /* Elimina márgenes extra */
+    font-size: 19px; /* Tamaño de fuente */
+}
+
+/* Estilo para los botones de cada sección */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #fba1ea; /* Fondo visible desde el principio */
+    color: rgb(4, 0, 0);
+    text-decoration: none;
+    border-radius: 7px;
+    margin-top: 20px;
+    font-weight: bold;
+   
+}
+
+.btn:hover {
+    background-color: #cec1d8;
+    transform: scale(1.05);
+}
+
+/* Menú hamburguesa */
+.menu-icon {
+    position: fixed;  /* Lo fija en una posición específica */
+    bottom: 20px;     /* Ajusta la distancia desde el borde inferior */
+    left: 50%;        /* Centra el ícono horizontalmente */
+    transform: translateX(-50%);  /* Ajuste de centramiento perfecto */
+    z-index: 9999;    /* Asegura que el ícono se mantenga encima de otros elementos */
+    cursor: pointer; /* Hace que el cursor sea un puntero */
+}
+
+.menu-icon .bar {
+    display: none;
+    width: 30px;  /* Ajusta el tamaño de las barras */
+    height: 5px;
+    margin: 6px auto; /* Espaciado entre las barras */
+    background-color: #333;  /* Color de las barras */
+    transition: all 0.3s ease; /* Suaviza la transición cuando se active */
+}
+
+/* Menú de navegación que aparece cuando se hace click */
+#navbar.active {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    position: fixed;
+    bottom: 80px;  /* Lo coloca justo arriba del ícono del menú */
+    left: 0;
+    width: 100%;   /* Hace que el menú ocupe todo el ancho */
+    background-color: #ffcbf2; /* Fondo del menú */
+    padding: 20px 0;
+    z-index: 9998; /* Lo pone justo debajo del ícono */
+}
+
+#navbar a {
+    display: block;
+    color: #252b8e;
+    font-weight: bold;
+    padding: 10px 0;
+    text-decoration: none;
+}
+
+#navbar a:hover {
+    background-color: #f0d7d7;  /* Efecto hover */
+}
+
+
+/* Añadir desplazamiento suave entre secciones */
+html {
+    scroll-behavior: smooth;
+}
